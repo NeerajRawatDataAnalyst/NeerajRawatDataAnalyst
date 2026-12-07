@@ -62,13 +62,4 @@ Each project repo includes the **dataset, Power Query scripts, the full DAX meas
 
 ---
 
-### 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NeerajRawatDataAnalyst&show_icons=true&hide_border=true" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NeerajRawatDataAnalyst&layout=compact&hide_border=true" height="160"/>
-</p>
-
----
-
 <p align="center"><i>"Without data, you're just another person with an opinion." — W. Edwards Deming</i></p>
