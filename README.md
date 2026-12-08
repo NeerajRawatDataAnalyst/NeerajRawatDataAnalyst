@@ -3,6 +3,8 @@
 <p align="center"><i>Enterprise BI & Analytics Leader · Data Engineering & AI Solutions Architect</i></p>
 
 <p align="center">
+  <a href="https://rawatneeraj005.github.io/"><img src="https://img.shields.io/badge/Portfolio%20site-0F172A?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio site"/></a>
+  <a href="https://github.com/RawatNeeraj005"><img src="https://img.shields.io/badge/Hands--on%20projects-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Hands-on projects"/></a>
   <a href="https://github.com/NeerajRawatDataAnalyst?tab=repositories"><img src="https://img.shields.io/badge/All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
 </p>
 
@@ -40,6 +42,20 @@ Each flagship is a **reference architecture with working code on synthetic data*
   <a href="https://github.com/NeerajRawatDataAnalyst/manufacturing-analytics-platform"><img src="https://raw.githubusercontent.com/NeerajRawatDataAnalyst/manufacturing-analytics-platform/main/dashboard-screenshots/02-operational-analytics.png" width="49%" alt="Manufacturing Analytics"/></a>
   <a href="https://github.com/NeerajRawatDataAnalyst/aws-enterprise-data-platform"><img src="https://raw.githubusercontent.com/NeerajRawatDataAnalyst/aws-enterprise-data-platform/main/dashboard-screenshots/01-executive-overview.png" width="49%" alt="AWS Enterprise Data Platform"/></a>
 </p>
+
+### 🛠️ Hands-on Implementations
+
+More of my work lives on [RawatNeeraj005](https://github.com/RawatNeeraj005) and on my [portfolio site](https://rawatneeraj005.github.io/). Each project there is built on a public-dataset schema and has its own automated checks.
+
+| Repository | What it shows |
+|---|---|
+| [Enterprise Transportation Analytics](https://github.com/RawatNeeraj005/fabric-transportation-analytics) | Fabric medallion → Warehouse → Direct Lake TMDL model, RLS · 35/35 checks |
+| [Executive Retail Analytics](https://github.com/RawatNeeraj005/fabric-retail-analytics) | Olist e-commerce on Fabric: CLV, cohorts, RFM, delivery · 33/33 checks |
+| [Financial & Operational Performance](https://github.com/RawatNeeraj005/financial-performance-analytics) | P&L, like-for-like YoY, back-tested revenue forecast |
+| [Customer 360 Intelligence](https://github.com/RawatNeeraj005/customer-360-analytics) | Churn drivers, revenue at risk, Tableau story + Power BI |
+| [Marketing & Attribution Analytics](https://github.com/RawatNeeraj005/looker-marketing-analytics) | Looker / LookML, BigQuery PDTs, multi-touch attribution · 23/23 checks |
+| [Python Automation Frameworks](https://github.com/RawatNeeraj005/python-automation-frameworks) | Data-quality gates, KPI reporting, anomaly monitoring · 58 tests |
+| [SQL Business Scenarios](https://github.com/RawatNeeraj005/sql-business-scenarios) | 20 scenarios: windows, cohorts, SCD2, tuning · 20/20 run |
 
 ### 📊 BI & Semantic Modelling
 
