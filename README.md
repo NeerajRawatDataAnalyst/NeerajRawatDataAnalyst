@@ -33,7 +33,7 @@ Each flagship is a **reference architecture with working code on synthetic data*
 |---|---|---|
 | [🟦 **Modern Data Platform on Microsoft Fabric**](https://github.com/NeerajRawatDataAnalyst/fabric-modern-data-platform) | Medallion lakehouse, Real-Time Intelligence, Direct Lake, deployment pipelines | Fabric · OneLake · PySpark · Delta · T-SQL · KQL · DAX |
 | [🤖 **AI-Powered Conversational BI Platform**](https://github.com/NeerajRawatDataAnalyst/ai-conversational-bi-platform) | Natural-language analytics, governed text-to-SQL, semantic search, MCP tools | Python · FastAPI · Claude · RAG · Vector search · MCP · DuckDB |
-| [🏭 **Enterprise Manufacturing Analytics Platform**](https://github.com/NeerajRawatDataAnalyst/manufacturing-analytics-platform) | OEE, downtime, predictive maintenance, inventory and supply chain | Fabric · Databricks · ADF · MLflow · scikit-learn · Power BI · Tableau |
+| [🏭 **Enterprise Manufacturing Analytics Platform**](https://github.com/NeerajRawatDataAnalyst/manufacturing-analytics-platform) | OEE, downtime, predictive maintenance, inventory and supply chain | Fabric · Databricks · ADF · MLflow · scikit-learn · Power BI |
 | [☁️ **Enterprise AWS Data Platform**](https://github.com/NeerajRawatDataAnalyst/aws-enterprise-data-platform) | Governed lakehouse for lending portfolio and risk analytics | S3 · Glue · Iceberg · Lambda · Step Functions · Redshift · Athena · Lake Formation · Terraform |
 
 <p align="center">
@@ -52,12 +52,26 @@ More of my work lives on [RawatNeeraj005](https://github.com/RawatNeeraj005) and
 | [Enterprise Transportation Analytics](https://github.com/RawatNeeraj005/fabric-transportation-analytics) | Fabric medallion → Warehouse → Direct Lake TMDL model, RLS · 35/35 checks |
 | [Executive Retail Analytics](https://github.com/RawatNeeraj005/fabric-retail-analytics) | Olist e-commerce on Fabric: CLV, cohorts, RFM, delivery · 33/33 checks |
 | [Financial & Operational Performance](https://github.com/RawatNeeraj005/financial-performance-analytics) | P&L, like-for-like YoY, back-tested revenue forecast |
-| [Customer 360 Intelligence](https://github.com/RawatNeeraj005/customer-360-analytics) | Churn drivers, revenue at risk, Tableau story + Power BI |
+| [Customer 360 Intelligence](https://github.com/RawatNeeraj005/customer-360-analytics) | Churn drivers, revenue at risk, churn model + Power BI |
 | [Marketing & Attribution Analytics](https://github.com/RawatNeeraj005/looker-marketing-analytics) | Looker / LookML, BigQuery PDTs, multi-touch attribution · 23/23 checks |
 | [Python Automation Frameworks](https://github.com/RawatNeeraj005/python-automation-frameworks) | Data-quality gates, KPI reporting, anomaly monitoring · 58 tests |
 | [SQL Business Scenarios](https://github.com/RawatNeeraj005/sql-business-scenarios) | 20 scenarios: windows, cohorts, SCD2, tuning · 20/20 run |
 
-### 📊 BI & Semantic Modelling
+### 📈 Tableau Analytics
+
+Tableau-only reference architectures: warehouse SQL, Python pipelines and tests, Tableau calculations (LOD, table calcs, parameters) and dashboard designs.
+
+| Repository | Focus | Core stack |
+|---|---|---|
+| [💼 **Accounting & Finance Analytics**](https://github.com/NeerajRawatDataAnalyst/tableau-accounting-finance-analytics) | GL & trial balance, AR aging / DSO, AP & duplicate-invoice detection, budget vs actual, month-end close, 13-week cash forecast | Tableau · SQL · DuckDB · Python · pytest |
+| [🏥 **Healthcare Analytics**](https://github.com/NeerajRawatDataAnalyst/tableau-healthcare-analytics) | Length of stay, 30-day readmissions, bed census, ED flow, claim denials, readmission-risk model, census forecast | Tableau · SQL · DuckDB · Python · scikit-learn |
+
+<p align="center">
+  <a href="https://github.com/NeerajRawatDataAnalyst/tableau-accounting-finance-analytics"><img src="https://raw.githubusercontent.com/NeerajRawatDataAnalyst/tableau-accounting-finance-analytics/main/dashboard-screenshots/01-executive-overview.png" width="49%" alt="Accounting & Finance Analytics (Tableau)"/></a>
+  <a href="https://github.com/NeerajRawatDataAnalyst/tableau-healthcare-analytics"><img src="https://raw.githubusercontent.com/NeerajRawatDataAnalyst/tableau-healthcare-analytics/main/dashboard-screenshots/01-executive-overview.png" width="49%" alt="Healthcare Analytics (Tableau)"/></a>
+</p>
+
+### 📊 Power BI Dashboards & Semantic Modelling
 
 | Repository | Focus |
 |---|---|
