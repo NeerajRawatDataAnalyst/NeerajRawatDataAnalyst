@@ -35,12 +35,15 @@ Each flagship is a **reference architecture with working code on synthetic data*
 | [🤖 **AI-Powered Conversational BI Platform**](https://github.com/NeerajRawatDataAnalyst/ai-conversational-bi-platform) | Natural-language analytics, governed text-to-SQL, semantic search, MCP tools | Python · FastAPI · Claude · RAG · Vector search · MCP · DuckDB |
 | [🏭 **Enterprise Manufacturing Analytics Platform**](https://github.com/NeerajRawatDataAnalyst/manufacturing-analytics-platform) | OEE, downtime, predictive maintenance, inventory and supply chain | Fabric · Databricks · ADF · MLflow · scikit-learn · Power BI |
 | [☁️ **Enterprise AWS Data Platform**](https://github.com/NeerajRawatDataAnalyst/aws-enterprise-data-platform) | Governed lakehouse for lending portfolio and risk analytics | S3 · Glue · Iceberg · Lambda · Step Functions · Redshift · Athena · Lake Formation · Terraform |
+| [🛒 **Amazon AI Business Intelligence Platform**](https://github.com/NeerajRawatDataAnalyst/amazon-seller-intelligence-dashboard) | AI business analyst for Amazon sellers: profit, PPC, SEO, competitors, forecasting, root causes and ranked actions; 10 pages for two sellers | SQL · Python · Tableau · Power BI · DAX · Claude · SP-API / Ads API data model |
 
 <p align="center">
   <a href="https://github.com/NeerajRawatDataAnalyst/fabric-modern-data-platform"><img src="https://raw.githubusercontent.com/NeerajRawatDataAnalyst/fabric-modern-data-platform/main/dashboard-screenshots/01-executive-overview.png" width="49%" alt="Fabric Modern Data Platform"/></a>
   <a href="https://github.com/NeerajRawatDataAnalyst/ai-conversational-bi-platform"><img src="https://raw.githubusercontent.com/NeerajRawatDataAnalyst/ai-conversational-bi-platform/main/dashboard-screenshots/03-chat-ui.png" width="49%" alt="AI Conversational BI"/></a>
   <a href="https://github.com/NeerajRawatDataAnalyst/manufacturing-analytics-platform"><img src="https://raw.githubusercontent.com/NeerajRawatDataAnalyst/manufacturing-analytics-platform/main/dashboard-screenshots/02-operational-analytics.png" width="49%" alt="Manufacturing Analytics"/></a>
   <a href="https://github.com/NeerajRawatDataAnalyst/aws-enterprise-data-platform"><img src="https://raw.githubusercontent.com/NeerajRawatDataAnalyst/aws-enterprise-data-platform/main/dashboard-screenshots/01-executive-overview.png" width="49%" alt="AWS Enterprise Data Platform"/></a>
+  <a href="https://github.com/NeerajRawatDataAnalyst/amazon-seller-intelligence-dashboard"><img src="https://raw.githubusercontent.com/NeerajRawatDataAnalyst/amazon-seller-intelligence-dashboard/main/dashboard-screenshots/client_a_01_executive_command_center.png" width="49%" alt="Amazon AI BI Platform: Executive Command Center"/></a>
+  <a href="https://github.com/NeerajRawatDataAnalyst/amazon-seller-intelligence-dashboard"><img src="https://raw.githubusercontent.com/NeerajRawatDataAnalyst/amazon-seller-intelligence-dashboard/main/dashboard-screenshots/client_b_02_ai_business_analyst.png" width="49%" alt="Amazon AI BI Platform: AI Business Analyst"/></a>
 </p>
 
 ### 🛠️ Hands-on Implementations
